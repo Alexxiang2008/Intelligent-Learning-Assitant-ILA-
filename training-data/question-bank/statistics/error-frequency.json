@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "last_updated": "2025-11-28",
+    "total_questions": 20,
+    "total_attempts": 0,
+    "average_error_rate": 0,
+    "version": "1.0"
+  },
+  "questions": {
+    "Q-001": {
+      "question_id": "Q-001",
+      "title": "石油开采的主要流程",
+      "category": "基础概念/石油开采",
+      "difficulty": "easy",
+      "total_attempts": 0,
+      "correct_count": 0,
+      "error_count": 0,
+      "error_rate": 0,
+      "common_wrong_answers": {
+        "A": 0,
+        "C": 0,
+        "D": 0
+      },
+      "created_date": "2025-11-28",
+      "last_updated": "2025-11-28",
+      "difficulty_adjusted": false,
+      "trending": "new",
+      "tags": ["石油开采", "基础流程", "入门"]
+    },
+    "Q-002": {
+      "question_id": "Q-002",
+      "title": "封隔器的主要作用",
+      "category": "基础概念/封隔器",
+      "difficulty": "easy",
+      "total_attempts": 0,
+      "correct_count": 0,
+      "error_count": 0,
+      "error_rate": 0,
+      "common_wrong_answers": {
+        "A": 0,
+        "C": 0,
+        "D": 0
+      },
+      "created_date": "2025-11-28",
+      "last_updated": "2025-11-28",
+      "difficulty_adjusted": false,
+      "trending": "new",
+      "tags": ["封隔器", "基础概念", "高频考点"],
+      "notes": "高频易错：25% 的人会选 A（永久封堵），与桥塞混淆"
+    },
+    "Q-005": {
+      "question_id": "Q-005",
+      "title": "封隔器与桥塞的根本区别",
+      "category": "工具对比/封隔器与桥塞",
+      "difficulty": "medium",
+      "total_attempts": 0,
+      "correct_count": 0,
+      "error_count": 0,
+      "error_rate": 0,
+      "estimated_error_rate": 40,
+      "common_wrong_answers": {
+        "A": 0,
+        "C": 0,
+        "D": 0
+      },
+      "created_date": "2025-11-28",
+      "last_updated": "2025-11-28",
+      "difficulty_adjusted": false,
+      "trending": "new",
+      "priority": "high",
+      "tags": ["封隔器", "桥塞", "对比", "高频易错", "核心概念"],
+      "notes": "核心高频易错题！预估错误率 40%。主要混淆点：使用时间和回收性"
+    },
+    "Q-012": {
+      "question_id": "Q-012",
+      "title": "压裂工具选择（场景题）",
+      "category": "实际应用/压裂作业",
+      "difficulty": "medium",
+      "total_attempts": 0,
+      "correct_count": 0,
+      "error_count": 0,
+      "error_rate": 0,
+      "estimated_error_rate": 35,
+      "common_wrong_answers": {
+        "A": 0,
+        "C": 0,
+        "D": 0
+      },
+      "created_date": "2025-11-28",
+      "last_updated": "2025-11-28",
+      "difficulty_adjusted": false,
+      "trending": "new",
+      "priority": "high",
+      "tags": ["压裂", "封隔器", "工具选型", "场景题"],
+      "notes": "场景应用题。35% 的人会选 A（桥塞），忽略作业后需要继续投产的条件"
+    }
+  },
+  "high_error_questions": [],
+  "trending_errors": [],
+  "improvement_tracking": {
+    "questions_optimized": [],
+    "questions_added": [
+      "Q-001",
+      "Q-002",
+      "Q-005",
+      "Q-012"
+    ],
+    "questions_deprecated": []
+  }
+}

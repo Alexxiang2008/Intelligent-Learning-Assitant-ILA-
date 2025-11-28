@@ -1,0 +1,187 @@
+{
+  "user_id": "employee_001",
+  "name": "张三",
+  "department": "技术部",
+  "position": "技术员",
+  "start_date": "2025-11-28",
+  "current_level": "intermediate",
+  "learning_path": "new_employee",
+
+  "overall_progress": {
+    "total_questions_attempted": 12,
+    "total_questions_correct": 9,
+    "accuracy_rate": 75.0,
+    "learning_streak_days": 3,
+    "total_learning_time_minutes": 180,
+    "modules_completed": ["M01", "M02", "M03"],
+    "modules_in_progress": ["M04"],
+    "modules_remaining": ["M05", "M06", "M07"]
+  },
+
+  "topics_mastered": [
+    {
+      "topic": "石油开采基础",
+      "mastered_date": "2025-11-28",
+      "confidence_level": "high"
+    },
+    {
+      "topic": "井下工具分类",
+      "mastered_date": "2025-11-28",
+      "confidence_level": "medium"
+    },
+    {
+      "topic": "封隔器基础概念",
+      "mastered_date": "2025-11-29",
+      "confidence_level": "high"
+    }
+  ],
+
+  "weak_areas": [
+    {
+      "topic": "坐封机制原理",
+      "error_count": 2,
+      "last_error_date": "2025-11-29",
+      "review_priority": "high",
+      "recommended_docs": [
+        "03-封隔器/坐封机制详解"
+      ]
+    },
+    {
+      "topic": "封隔器与桥塞对比",
+      "error_count": 1,
+      "last_error_date": "2025-11-29",
+      "review_priority": "high",
+      "recommended_docs": [
+        "04-桥塞/桥塞与封隔器对比"
+      ]
+    }
+  ],
+
+  "question_history": [
+    {
+      "question_id": "Q-001",
+      "attempts": [
+        {
+          "date": "2025-11-28T09:00:00",
+          "answer": "B",
+          "correct": true,
+          "time_spent_seconds": 45
+        }
+      ],
+      "status": "mastered",
+      "next_review_date": "2025-12-28"
+    },
+    {
+      "question_id": "Q-002",
+      "attempts": [
+        {
+          "date": "2025-11-28T09:10:00",
+          "answer": "A",
+          "correct": false,
+          "time_spent_seconds": 60
+        },
+        {
+          "date": "2025-11-29T10:00:00",
+          "answer": "B",
+          "correct": true,
+          "time_spent_seconds": 50
+        }
+      ],
+      "status": "reviewing",
+      "next_review_date": "2025-12-02"
+    },
+    {
+      "question_id": "Q-005",
+      "attempts": [
+        {
+          "date": "2025-11-29T14:00:00",
+          "answer": "A",
+          "correct": false,
+          "time_spent_seconds": 120
+        }
+      ],
+      "status": "needs_review",
+      "next_review_date": "2025-11-30",
+      "notes": "混淆了封隔器和桥塞的使用时间"
+    }
+  ],
+
+  "review_queue": [
+    {
+      "question_id": "Q-005",
+      "priority": "urgent",
+      "due_date": "2025-11-30",
+      "reason": "高频易错题，答错1次"
+    },
+    {
+      "question_id": "Q-002",
+      "priority": "normal",
+      "due_date": "2025-12-02",
+      "reason": "间隔复习"
+    }
+  ],
+
+  "milestones": [
+    {
+      "name": "入门",
+      "achieved": true,
+      "date": "2025-11-28",
+      "criteria": "完成基础模块 M01-M02"
+    },
+    {
+      "name": "进阶",
+      "achieved": false,
+      "progress": 50,
+      "criteria": "完成核心模块 M03-M05"
+    }
+  ],
+
+  "session_logs": [
+    {
+      "session_id": "S001",
+      "date": "2025-11-28",
+      "start_time": "09:00:00",
+      "end_time": "10:30:00",
+      "duration_minutes": 90,
+      "questions_attempted": ["Q-001", "Q-002", "Q-004"],
+      "accuracy": 66.7,
+      "notes": "首次学习，对基础概念有良好理解"
+    },
+    {
+      "session_id": "S002",
+      "date": "2025-11-29",
+      "start_time": "10:00:00",
+      "end_time": "11:00:00",
+      "duration_minutes": 60,
+      "questions_attempted": ["Q-002", "Q-005", "Q-006"],
+      "accuracy": 33.3,
+      "notes": "封隔器和桥塞的对比需要加强"
+    }
+  ],
+
+  "preferences": {
+    "difficulty_preference": "adaptive",
+    "question_types": ["choice", "scenario"],
+    "learning_speed": "normal",
+    "review_frequency": "daily"
+  },
+
+  "badges_earned": [
+    {
+      "badge": "快速入门",
+      "earned_date": "2025-11-28",
+      "description": "首日完成3个模块"
+    }
+  ],
+
+  "next_steps": {
+    "recommended_module": "M04",
+    "recommended_questions": ["Q-003", "Q-005"],
+    "estimated_time": "60 分钟",
+    "learning_tips": [
+      "重点理解封隔器和桥塞的根本区别",
+      "通过实际案例加深理解",
+      "每天复习高频易错题"
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+# 企业内训课程大纲
+# Enterprise Training Curriculum
+
+version: "1.0"
+last_updated: "2025-11-28"
+target_company: "石油井下工具制造企业"
+
+# 课程总览
+overview:
+  total_duration: "6.5 小时"
+  recommended_days: "3-4 天"
+  difficulty_levels:
+    - basic: "🟢 初级 - 新员工入门"
+    - intermediate: "🟡 中级 - 技术员进阶"
+    - advanced: "🔴 高级 - 工程师专业"
+
+# 学习路径
+learning_paths:
+
+  # 路径 1: 新员工（零基础）
+  new_employee:
+    name: "新员工入职培训"
+    target: "零基础新员工"
+    duration: "6.5 小时"
+    days: 4
+    modules:
+      - id: "M01"
+        name: "石油开采基础"
+        duration: "30 分钟"
+        docs:
+          - "01-基础知识/石油开采流程"
+        questions:
+          - "Q-001"
+        objectives:
+          - "理解石油开采的主要流程"
+          - "了解各阶段使用的工具"
+
+      - id: "M02"
+        name: "井下工具概览"
+        duration: "45 分钟"
+        docs:
+          - "02-井下工具分类/井下工具概览"
+        questions:
+          - "Q-004"
+        objectives:
+          - "掌握井下工具的分类体系"
+          - "了解各类工具的用途"
+
+      - id: "M03"
+        name: "封隔器基础知识"
+        duration: "1 小时"
+        docs:
+          - "03-封隔器/封隔器基础"
+        questions:
+          - "Q-002"
+          - "Q-006"
+        objectives:
+          - "理解封隔器的定义和作用"
+          - "掌握封隔器的三大特征"
+          - "了解5种坐封机制"
+        key_points:
+          - "封隔器 = 临时 + 可回收 + 环空密封"
+          - "压裂作业必备工具"
+
+      - id: "M04"
+        name: "桥塞基础知识"
+        duration: "1 小时"
+        docs:
+          - "04-桥塞/桥塞基础"
+        questions:
+          - "Q-003"
+        objectives:
+          - "理解桥塞的定义和作用"
+          - "掌握桥塞的核心特征"
+          - "了解桥塞的分类"
+        key_points:
+          - "桥塞 = 永久 + 不可回收 + 全封堵"
+          - "分段压裂和封层使用"
+
+      - id: "M05"
+        name: "封隔器与桥塞对比"
+        duration: "1.5 小时"
+        docs:
+          - "04-桥塞/桥塞与封隔器对比"
+          - "03-封隔器/坐封机制详解"
+        questions:
+          - "Q-005"  # 高频易错！
+        objectives:
+          - "深刻理解两者的根本区别"
+          - "掌握选型决策要点"
+        warning: "⚠️ 这是最容易混淆的知识点，务必深入理解！"
+        key_points:
+          - "使用时间：临时 vs 永久"
+          - "回收性：可回收 vs 不可回收"
+          - "应用：压裂酸化 vs 封层分段"
+
+      - id: "M06"
+        name: "工具选型实践"
+        duration: "45 分钟"
+        docs:
+          - "03-封隔器/封隔器选型"
+        questions:
+          - "Q-012"  # 场景题
+        objectives:
+          - "学会根据作业类型选择工具"
+          - "理解选型的关键参数"
+        case_study:
+          - "08-实际案例/姬塬油田压裂案例"
+
+      - id: "M07"
+        name: "实际案例分析"
+        duration: "1 小时"
+        docs:
+          - "08-实际案例/姬塬油田压裂案例"
+          - "08-实际案例/打捞作业案例"
+        objectives:
+          - "通过真实案例巩固理解"
+          - "学习故障处理经验"
+
+  # 路径 2: 技术员进阶
+  technician:
+    name: "技术员专业培训"
+    target: "有基础的技术员"
+    duration: "4 小时"
+    days: 2
+    modules:
+      - id: "T01"
+        name: "封隔器深入学习"
+        duration: "2 小时"
+        docs:
+          - "03-封隔器/封隔器分类"
+          - "03-封隔器/坐封机制详解"
+          - "03-封隔器/封隔器选型"
+        questions:
+          - "Q-006"
+          - "Q-015"
+        objectives:
+          - "精通5种坐封机制"
+          - "掌握选型参数"
+
+      - id: "T02"
+        name: "故障诊断与处理"
+        duration: "1.5 小时"
+        docs:
+          - "03-封隔器/常见故障处理"
+        questions:
+          - "Q-020"
+        objectives:
+          - "掌握常见故障的诊断方法"
+          - "学会应急处理措施"
+
+      - id: "T03"
+        name: "综合实战"
+        duration: "30 分钟"
+        questions:
+          - "Q-012"
+          - "Q-018"
+        objectives:
+          - "综合运用所学知识"
+          - "提升实战能力"
+
+  # 路径 3: 工程师高级
+  engineer:
+    name: "工程师高级培训"
+    target: "工程技术人员"
+    duration: "6 小时"
+    days: 3
+    modules:
+      - id: "E01"
+        name: "高级完井技术"
+        duration: "2 小时"
+        docs:
+          - "06-完井工具/射孔技术"
+          - "07-井控技术/井控基础"
+        objectives:
+          - "掌握完井工艺设计"
+          - "了解井控技术要点"
+
+      - id: "E02"
+        name: "分段压裂技术"
+        duration: "2 小时"
+        docs:
+          - "03-封隔器/封隔器基础"
+          - "04-桥塞/桥塞基础"
+        questions:
+          - "Q-018"
+        objectives:
+          - "理解分段压裂工艺"
+          - "掌握工具组合选型"
+
+      - id: "E03"
+        name: "案例分析与优化"
+        duration: "2 小时"
+        questions:
+          - "Q-025"
+        objectives:
+          - "分析典型案例"
+          - "学习优化方法"
+
+# 考核标准
+assessment:
+  levels:
+    - level: "合格"
+      criteria:
+        - "完成所有必修课程"
+        - "测试正确率 ≥ 70%"
+        - "高频易错题全部掌握"
+
+    - level: "良好"
+      criteria:
+        - "完成所有课程"
+        - "测试正确率 ≥ 85%"
+        - "能够独立完成工具选型"
+
+    - level: "优秀"
+      criteria:
+        - "完成所有课程 + 扩展阅读"
+        - "测试正确率 ≥ 95%"
+        - "能够进行故障诊断和优化"
+
+# 高频易错知识点
+critical_topics:
+  - topic: "封隔器与桥塞的区别"
+    questions: ["Q-005"]
+    error_rate: 40
+    importance: 5
+    review_frequency: "每周"
+
+  - topic: "压裂工具选型"
+    questions: ["Q-012"]
+    error_rate: 35
+    importance: 5
+    review_frequency: "每周"
+
+  - topic: "坐封机制"
+    questions: ["Q-006"]
+    error_rate: 25
+    importance: 4
+    review_frequency: "每两周"
+
+# 复习计划
+review_schedule:
+  spaced_repetition:
+    - interval: "1 天"
+      condition: "首次答错"
+    - interval: "3 天"
+      condition: "首次答对"
+    - interval: "7 天"
+      condition: "连续 2 次答对"
+    - interval: "30 天"
+      condition: "连续 3 次答对（已掌握）"
+
+  intensive_review:
+    - name: "高频易错题周回顾"
+      frequency: "每周一"
+      questions: ["Q-005", "Q-012"]
+
+    - name: "综合测试"
+      frequency: "每月"
+      question_count: 20
+      passing_score: 85
+
+# 学习数据追踪
+tracking:
+  metrics:
+    - "题目完成数"
+    - "正确率"
+    - "平均答题时间"
+    - "弱点知识领域"
+    - "学习连续天数"
+
+  milestones:
+    - name: "入门"
+      criteria: "完成基础模块 (M01-M02)"
+    - name: "进阶"
+      criteria: "完成核心模块 (M03-M05)"
+    - name: "精通"
+      criteria: "全部模块正确率 ≥ 85%"
+
+# 知识图谱（依赖关系）
+knowledge_graph:
+  dependencies:
+    "井下工具概览":
+      prerequisite: ["石油开采基础"]
+      next: ["封隔器基础", "桥塞基础"]
+
+    "封隔器基础":
+      prerequisite: ["井下工具概览"]
+      next: ["坐封机制", "封隔器选型"]
+
+    "桥塞基础":
+      prerequisite: ["井下工具概览"]
+      next: ["封隔器与桥塞对比"]
+
+    "封隔器与桥塞对比":
+      prerequisite: ["封隔器基础", "桥塞基础"]
+      next: ["工具选型实践"]
+
+    "工具选型实践":
+      prerequisite: ["封隔器与桥塞对比"]
+      next: ["实际案例分析"]
+
+# 参考资料
+references:
+  internal:
+    - "training-data/knowledge-base/"
+    - "training-data/question-bank/"
+
+  external:
+    - name: "石油钻井工程"
+      url: "https://baike.baidu.com/item/石油钻井工程"
+    - name: "井下工具技术手册"
+      type: "内部资料"
